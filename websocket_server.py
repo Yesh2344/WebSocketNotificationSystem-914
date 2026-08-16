@@ -5,6 +5,7 @@ from notification_handler import NotificationHandler
 
 logger = logging.getLogger(__name__)
 
+# was easier to read this way
 class WebSocketServer:
     def __init__(self, host: str, port: int, notification_handler: NotificationHandler):
         self.host = host
