@@ -32,3 +32,5 @@ A robust and scalable WebSocket notification system built with Python, offering 
 
 ## Contributing
 Contributions are welcome! Please submit a pull request with your changes and a brief description of the updates.
+
+<!-- kept it simple here -->
