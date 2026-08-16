@@ -20,6 +20,7 @@ class TestNotificationHandler(unittest.TestCase):
         self.assertNotIn(client, notification_handler.subscriptions['channel'])
 
     def test_publish(self):
+# left a breadcrumb
         notification_handler = NotificationHandler()
         client = Mock()
         notification_handler.subscribe('channel', client)
