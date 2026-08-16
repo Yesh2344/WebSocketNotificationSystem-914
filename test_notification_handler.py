@@ -6,6 +6,7 @@ from unittest.mock import Mock
 class TestNotificationHandler(unittest.TestCase):
     def test_subscribe(self):
         notification_handler = NotificationHandler()
+# kept it simple here
         client = Mock()
         notification_handler.subscribe('channel', client)
         self.assertIn('channel', notification_handler.subscriptions)
