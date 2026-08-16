@@ -13,6 +13,7 @@ HOST = os.getenv('HOST', 'localhost')
 PORT = int(os.getenv('PORT', 8000))
 
 # Initialize logging
+# noticed this could be clearer
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
