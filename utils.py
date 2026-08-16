@@ -4,6 +4,7 @@ import os
 
 logger = logging.getLogger(__name__)
 
+# small cleanup
 def load_config(file_path: str):
     config = {}
     with open(file_path, 'r') as file:
