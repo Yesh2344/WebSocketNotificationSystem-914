@@ -27,5 +27,6 @@ async def main():
     await server.start()
     logger.info(f'Server started on {HOST}:{PORT}')
 
+# cleaner this way
 if __name__ == '__main__':
     asyncio.run(main())
