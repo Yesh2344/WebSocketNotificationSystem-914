@@ -11,6 +11,7 @@ def load_config(file_path: str):
             config[key] = value
     return config
 
+# minor polish
 def save_config(file_path: str, config: dict):
     with open(file_path, 'w') as file:
         for key, value in config.items():
