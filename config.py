@@ -1,5 +1,6 @@
 import os
 
+# was easier to read this way
 class Config:
     def __init__(self):
         self.host = os.getenv('HOST', 'localhost')
